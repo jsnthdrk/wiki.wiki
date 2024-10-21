@@ -21,3 +21,14 @@ novo paragrafo
         - 3.3.1
     - 3.2
 
+### Listas numeradas
+
+1. item 1
+2. item 2
+4. item 4
+
+## Realce
+- italico: *este texto esta em italico* e esta *palavra* tambem
+- negrito: **este texto esta em negrito** e esta **palavra** tambem
+- riscado: ~~este texto está riscado~~
+- texto monoespaçado: ``print("ola mundo")``
